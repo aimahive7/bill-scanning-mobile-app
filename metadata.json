@@ -1,0 +1,6 @@
+{
+  "name": "Bill2CSV",
+  "description": "Scan and convert billing or invoice receipts into structured CSV data using high-accuracy ML Kit OCR text scanning with full editing and sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
